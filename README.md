@@ -1,16 +1,22 @@
-## Hi there 👋
+# Abdallah Mohammed
 
-<!--
-**abdallahmhasan2/abdallahmhasan2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Flutter Developer | IEEE ManCSC Volunteer | Computer Science at Mansoura University**
 
-Here are some ideas to get you started:
+I am an aspiring Flutter developer and Computer Science student at Mansoura University, building my skills in mobile app development, SQL, and Git.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📍 El Mansoura, Egypt
+- 📱 Focus: Flutter and mobile app development
+- 🤝 Volunteer with IEEE ManCSC
+- 🎓 Computer Science, Mansoura University (2026)
+
+## Certifications
+
+- Intermediate SQL
+- Introduction to SQL
+- Introduction to Mobile App Development
+- Introduction to Git
+
+## Contact
+
+- [Email](mailto:abdallahmhasan2@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/abdallah-mohammed-5b4062441/)
